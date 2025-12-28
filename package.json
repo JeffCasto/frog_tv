@@ -24,8 +24,19 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
+    "@nkzw/create-context-hook": "^1.1.0",
+    "@types/react": "^19.2.7",
+    "@types/react-native": "^0.73.0",
+    "expo": "^54.0.30",
+    "expo-av": "^16.0.8",
+    "expo-haptics": "^15.0.8",
+    "expo-linear-gradient": "^15.0.8",
+    "expo-router": "^6.0.21",
     "firebase-admin": "^13.6.0",
-    "firebase-functions": "^7.0.0"
+    "firebase-functions": "^7.0.0",
+    "lucide-react-native": "^0.562.0",
+    "react": "^19.2.3",
+    "react-native": "^0.83.1"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
