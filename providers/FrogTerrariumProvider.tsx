@@ -10,6 +10,7 @@ interface FrogTerrariumState {
   currentChannel: number;
   boopFrog: (frogId: string) => void;
   throwFly: (x: number, y: number) => void;
+  eatFly: (flyId: string) => void;
   changeChannel: () => void;
   changeRoomStyle: (style: RoomStyle) => void;
 }
@@ -109,6 +110,10 @@ export const [FrogTerrariumProvider, useFrogTerrarium] = createContextHook<FrogT
     }, 3000);
   }, []);
 
+  const eatFly = useCallback((flyId: string) => {
+    setFlies((prev) => prev.filter((f) => f.id !== flyId));
+  }, []);
+
   const changeChannel = useCallback(() => {
     setCurrentChannel((prev) => (prev + 1) % 10);
   }, []);
@@ -125,6 +130,7 @@ export const [FrogTerrariumProvider, useFrogTerrarium] = createContextHook<FrogT
     currentChannel,
     boopFrog,
     throwFly,
+    eatFly,
     changeChannel,
     changeRoomStyle,
   };
