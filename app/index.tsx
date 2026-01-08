@@ -260,7 +260,7 @@ export default function TerrariumScreen() {
                         style={styles.couchGradient}
                       />
                     </View>
-                    <Frog frog={frog} />
+                    <Frog frog={frog} index={index} />
                   </TouchableOpacity>
                 ))}
               </View>
